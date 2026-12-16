@@ -22,10 +22,10 @@ I'm a BSc Computer Science student at Eduvos, based in South Africa, with a part
 | MyFRIEND C2C E-commerce | Individual full-stack marketplace project |
 | Smart Irrigation System | Embedded systems and sensor-based automation |
 | Mechanic's Hardware | Hardware store management application |
-| Waste Management Tracking System | Java object-oriented programming, reporting and data validation |
-| Java Programming Projects | Java console applications and object-oriented programming exercises |
+| [Waste Management Tracking System](https://github.com/60k4ng/waste-management-tracking-system) | Java object-oriented programming, reporting and data validation |
+| [Java Programming Projects](https://github.com/60k4ng/java-programming-projects) | Java console applications and object-oriented programming exercises |
 
-I am currently reviewing the visibility of my academic repositories. Source code for private projects may be shared where appropriate and permitted.
+The linked projects are publicly available. The remaining academic repositories are private while I review publication permissions and security; their source code may be shared where appropriate and permitted.
 
 ## Professional development
 
